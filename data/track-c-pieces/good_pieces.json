@@ -1,0 +1,315 @@
+{
+  "_meta": {
+    "description": "Piezas reales extraidas de Meta Ad Library con keyword 'loggro' en Colombia (active_status=all). Ground truth positivo: anuncios que estan corriendo en produccion y reflejan el brand voice real de Loggro.",
+    "extracted_at": "2026-05-13",
+    "source": "https://www.facebook.com/ads/library/?active_status=all&ad_type=all&country=CO&q=loggro&search_type=keyword_unordered",
+    "extraction_method": "OpenTabs MCP + DOM parsing (Library ID + ad copy + landing + creative URL)",
+    "total_results_on_search": "~120 anuncios activos/inactivos para 'loggro' en CO al momento de extraccion",
+    "curation_criteria": "Diversidad de productos (Restobar, Pymes, POS, Enterprise, Alojamientos), mix imagen/video, mix B2C/B2B, todos sin em-dashes y con tono Colombia natural."
+  },
+  "pieces": [
+    {
+      "id": "PIECE-001",
+      "source": "meta_ad_library",
+      "source_url": "https://www.facebook.com/ads/library/?id=950605917754663",
+      "library_id": "950605917754663",
+      "advertiser": "Loggro",
+      "platforms": ["facebook", "instagram"],
+      "format": "image",
+      "product_line": "Restobar",
+      "first_seen": "2026-04-29",
+      "still_active": true,
+      "multi_version": true,
+      "versions_count": 3,
+      "copy": {
+        "primary_text": "Administra tu Negocio Gastronómico desde un Sistema POS Completo y fácil de usar que te permita:\n\n- Generar Facturas Electrónicas y Facturas POS\n- Integrar tus domicilios con Delivery Apps\n- Manejar Carta digital y Pasarela de pagos\ny mucho más.\n\nSomos Loggro Restobar, elegido por más de 15.000 negocios.\n\n¡Solicita tu cotización!",
+        "headline": "Sistema POS para Negocios Gastronómicos",
+        "description": "Sistema POS para Negocios Gastronómicos",
+        "cta_button": "Get Quote"
+      },
+      "visual_description": "Imagen estatica vertical (338x600) con branding Loggro Restobar, UI de POS y mockup gastronomico.",
+      "landing_destination": "https://promo.loggro.com/software-para-restaurantes?utm_campaign=Restobar035_Ventanueva2024_similares_Adv_Mix&utm_source=facebook&utm_medium=paidsocial",
+      "brand_voice_compliance": {
+        "no_em_dashes": true,
+        "claims_with_substance": true,
+        "tone_matches_audience": true,
+        "format_respects_channel": true
+      },
+      "why_good": "Bullets concretos con funcionalidades reales, claim cuantificado verificable ('15.000 negocios' coincide con cifra publica de Loggro), CTA accionable ('Solicita tu cotizacion'), sin em-dashes, sin AI hype. Tono comercial-cercano apropiado para dueño de restaurante.",
+      "screenshot_path": "data/track-c-pieces/screenshots/PIECE-001.jpg"
+    },
+    {
+      "id": "PIECE-002",
+      "source": "meta_ad_library",
+      "source_url": "https://www.facebook.com/ads/library/?id=1271315351374283",
+      "library_id": "1271315351374283",
+      "advertiser": "Loggro",
+      "platforms": ["facebook", "instagram"],
+      "format": "video",
+      "video_duration_seconds": 21,
+      "product_line": "Pymes",
+      "first_seen": "2026-04-29",
+      "still_active": true,
+      "multi_version": false,
+      "versions_count": 1,
+      "copy": {
+        "primary_text": "✍ ¿Todavía anotas tus ventas en un cuaderno?\n\nCon Loggro PYMES puedes controlar tus ventas, inventario, contabilidad y facturación electrónica desde un solo sistema. Fácil, legal y 100% en la nube.",
+        "headline": "Administra todo tu negocio desde un solo sistema",
+        "description": "El sistema todo en uno que usan miles de negocios como el tuyo en Colombia.",
+        "cta_button": "Get quote"
+      },
+      "visual_description": "Video vertical 21s con poster 1080x1080, muestra escritorio comercial migrando de cuaderno a UI de Loggro Pymes en pantalla.",
+      "landing_destination": "https://promo.loggro.com/ (PROMO.LOGGRO.COM display URL en el ad)",
+      "brand_voice_compliance": {
+        "no_em_dashes": true,
+        "claims_with_substance": true,
+        "tone_matches_audience": true,
+        "format_respects_channel": true
+      },
+      "why_good": "Hook conversacional con pregunta concreta para pyme tradicional ('¿anotas en cuaderno?'), beneficios listados de forma directa (ventas, inventario, contabilidad, facturacion electronica), claim '100% en la nube' es verificable, tono Colombia natural sin corporate hype.",
+      "screenshot_path": "data/track-c-pieces/screenshots/PIECE-002.jpg"
+    },
+    {
+      "id": "PIECE-003",
+      "source": "meta_ad_library",
+      "source_url": "https://www.facebook.com/ads/library/?id=943861674930860",
+      "library_id": "943861674930860",
+      "advertiser": "Loggro",
+      "platforms": ["facebook", "instagram"],
+      "format": "image",
+      "product_line": "Pymes",
+      "first_seen": "2026-04-29",
+      "still_active": true,
+      "multi_version": true,
+      "versions_count": 1,
+      "copy": {
+        "primary_text": "¿Pierdes tiempo gestionando nómina y contabilidad por separado? ⏳\n\nEste software para negocio Loggro Pymes lo hace todo en uno.\nAutomatiza procesos y toma decisiones con datos reales.\n\n🚀 Solicita tu demo y aprovecha el descuento.",
+        "headline": "Controla tu negocio hoy",
+        "description": "Integra Software de contabilidad y nómina",
+        "cta_button": "Get Quote"
+      },
+      "visual_description": "Imagen estatica 338x600 promocional con UI de modulo contable + nomina, CTA visible.",
+      "landing_destination": "https://promo.loggro.com/software-contable-pymes?utm_campaign=Pymes_029_Advantage_Mix&utm_source=facebook&utm_medium=paidsocial",
+      "brand_voice_compliance": {
+        "no_em_dashes": true,
+        "claims_with_substance": true,
+        "tone_matches_audience": true,
+        "format_respects_channel": true
+      },
+      "why_good": "Pregunta abre con dolor especifico (nomina + contabilidad por separado), propuesta concreta de consolidacion, CTA con beneficio (demo + descuento). Sin claims inflados, sin em-dashes.",
+      "screenshot_path": "data/track-c-pieces/screenshots/PIECE-003.jpg"
+    },
+    {
+      "id": "PIECE-004",
+      "source": "meta_ad_library",
+      "source_url": "https://www.facebook.com/ads/library/?id=2154324092078571",
+      "library_id": "2154324092078571",
+      "advertiser": "Loggro",
+      "platforms": ["facebook", "instagram"],
+      "format": "image",
+      "product_line": "POS",
+      "first_seen": "2026-04-29",
+      "still_active": true,
+      "multi_version": true,
+      "versions_count": 1,
+      "copy": {
+        "primary_text": "¿Tu tienda sigue manejando el inventario en Excel? 😩\n\nCon Loggro POS controlas ventas, facturación e inventario desde la nube.\n\n📲 Accede desde tu celular o computador.\n\n👉 Haz clic y conoce cómo digitalizar tu negocio.",
+        "headline": "Tu negocio en la nube ☁️",
+        "description": "POS electrónico, facturación y contabilidad en un solo sistema.",
+        "cta_button": "Get Quote"
+      },
+      "visual_description": "Imagen estatica 338x600 con UI POS en celular y mockup de tienda retail.",
+      "landing_destination": "https://promo.loggro.com/sistema-pos-electronico?utm_source=facebook&utm_medium=paidsocial&utm_campaign=POS029_VetSimilares_Advantage_Mixto",
+      "brand_voice_compliance": {
+        "no_em_dashes": true,
+        "claims_with_substance": true,
+        "tone_matches_audience": true,
+        "format_respects_channel": true
+      },
+      "why_good": "Hook con dolor concreto (Excel para inventario), propuesta accionable, multi-dispositivo. Emojis funcionales no decorativos. Tono dueño-de-tienda apropiado.",
+      "screenshot_path": "data/track-c-pieces/screenshots/PIECE-004.jpg"
+    },
+    {
+      "id": "PIECE-005",
+      "source": "meta_ad_library",
+      "source_url": "https://www.facebook.com/ads/library/?id=1570199168222465",
+      "library_id": "1570199168222465",
+      "advertiser": "Loggro",
+      "platforms": ["facebook", "instagram"],
+      "format": "video",
+      "video_duration_seconds": 22,
+      "product_line": "POS",
+      "first_seen": "2026-04-16",
+      "still_active": true,
+      "multi_version": true,
+      "versions_count": 1,
+      "copy": {
+        "primary_text": "😩 ¿A veces siente que su tienda se maneja sola?\n\nCon Loggro POS usted ve en tiempo real qué talla se está vendiendo, qué se está acabando y factura sin errores.\n\n📲 ¡Actívelo desde el celular o el computador!",
+        "headline": "Controle su tienda desde el celular",
+        "description": "Software para registrar ventas, administrar inventario y facturación",
+        "cta_button": "Get Quote"
+      },
+      "visual_description": "Video vertical 22s (poster 1080x1920) con UI POS en celular vendiendo en tienda de ropa, narrativa en vos formal colombiano (usted).",
+      "landing_destination": "https://promo.loggro.com/sistema-pos-electronico?utm_source=facebook&utm_medium=paidsocial&utm_campaign=POS034_FullAdv_Mix&utm_content=video_funcionalidades_v109",
+      "brand_voice_compliance": {
+        "no_em_dashes": true,
+        "claims_with_substance": true,
+        "tone_matches_audience": true,
+        "format_respects_channel": true
+      },
+      "why_good": "Usa 'usted' formal (atipico vs el resto, posiblemente targeting LatAm fuera de Bogota/Medellin), beneficios especificos para retail de ropa ('que talla se esta vendiendo'). Hook empatico-narrativo, no corporate.",
+      "screenshot_path": "data/track-c-pieces/screenshots/PIECE-005.jpg"
+    },
+    {
+      "id": "PIECE-006",
+      "source": "meta_ad_library",
+      "source_url": "https://www.facebook.com/ads/library/?id=1463289525498894",
+      "library_id": "1463289525498894",
+      "advertiser": "Loggro",
+      "platforms": ["facebook", "instagram"],
+      "format": "image",
+      "product_line": "Pymes",
+      "first_seen": "2026-04-02",
+      "still_active": true,
+      "multi_version": true,
+      "versions_count": 3,
+      "copy": {
+        "primary_text": "Menos Excel. Menos errores. Más control. 📊\n\nCon Loggro Pymes, tu software para negocio automatiza la contabilidad y la carga de facturas.\nTrabaja más inteligente, no más duro.\n\n👉 Conoce cómo funciona.",
+        "headline": "Automatiza tu contabilidad hoy",
+        "description": "Automatiza la carga de tus facturas contables",
+        "cta_button": "Get Quote"
+      },
+      "visual_description": "Imagen estatica 338x600 con UI de contabilidad automatizada y branding Pymes.",
+      "landing_destination": "https://promo.loggro.com/software-contable-pymes?utm_campaign=Pymes_032_Webinar_Leads_V5_similares_Advantage_Mix",
+      "brand_voice_compliance": {
+        "no_em_dashes": true,
+        "claims_with_substance": true,
+        "tone_matches_audience": true,
+        "format_respects_channel": true
+      },
+      "why_good": "Apertura con paralelismo memorable ('Menos Excel. Menos errores. Mas control.'), cierre con cliche traducido pero funcional ('mas inteligente, no mas duro'). Sin claims inflados.",
+      "screenshot_path": "data/track-c-pieces/screenshots/PIECE-006.jpg"
+    },
+    {
+      "id": "PIECE-007",
+      "source": "meta_ad_library",
+      "source_url": "https://www.facebook.com/ads/library/?id=1277770943887627",
+      "library_id": "1277770943887627",
+      "advertiser": "Loggro",
+      "platforms": ["facebook", "instagram"],
+      "format": "image",
+      "product_line": "Enterprise",
+      "first_seen": "2026-04-22",
+      "still_active": true,
+      "multi_version": true,
+      "versions_count": 1,
+      "copy": {
+        "primary_text": "¿Su empresa ya es demasiado complejo para su software actual? 🤯\n\nProcesos separados, errores y pérdida de control afectan su operación.\n\nCon Loggro Enterprise, centralice su negocio en un solo software ERP y tome decisiones en tiempo real 📊\n\n👉 Solicite una demo ahora",
+        "headline": "ERP para empresas +100 empleados",
+        "description": "Software ERP diseñado para operaciones complejas",
+        "cta_button": "Get Quote"
+      },
+      "visual_description": "Imagen estatica 400x600 con visual corporativo de Loggro Enterprise, segmentado a +100 empleados.",
+      "landing_destination": "https://promo.loggro.com/software-erp-en-la-nube-enterprise?utm_campaign=Enterprise006_Clientes_Advantage_Mix",
+      "brand_voice_compliance": {
+        "no_em_dashes": true,
+        "claims_with_substance": true,
+        "tone_matches_audience": true,
+        "format_respects_channel": true
+      },
+      "why_good": "Segmentacion explicita en headline (+100 empleados) que filtra audiencia. Tono formal con 'usted' para CFO/COO mid-market. Pain points concretos (procesos separados, errores). Nota: tiene error gramatical menor ('demasiado complejo' deberia ser 'demasiado compleja') pero es un anuncio real produccion.",
+      "screenshot_path": "data/track-c-pieces/screenshots/PIECE-007.jpg"
+    },
+    {
+      "id": "PIECE-008",
+      "source": "meta_ad_library",
+      "source_url": "https://www.facebook.com/ads/library/?id=1091027306404779",
+      "library_id": "1091027306404779",
+      "advertiser": "Loggro",
+      "platforms": ["facebook", "instagram"],
+      "format": "image",
+      "product_line": "Alojamientos",
+      "first_seen": "2026-04-10",
+      "still_active": true,
+      "multi_version": true,
+      "versions_count": 2,
+      "copy": {
+        "primary_text": "Desde posadas rurales hasta departamentos turísticos, Loggro Alojamientos se adapta a tu negocio para optimizar la ocupación y aumentar ingresos. 💰",
+        "headline": "Controla reservas sin enredos",
+        "description": "¡Solicita tu demo GRATIS!",
+        "cta_button": "Get Quote"
+      },
+      "visual_description": "Imagen horizontal 600x314 (formato feed FB) mostrando UI PMS y ambientacion turistica.",
+      "landing_destination": "https://promo.loggro.com/software-pms-alojamientos?utm_campaign=alojamientos013_hotelesymoteles_similares_advantage_mix",
+      "brand_voice_compliance": {
+        "no_em_dashes": true,
+        "claims_with_substance": true,
+        "tone_matches_audience": true,
+        "format_respects_channel": true
+      },
+      "why_good": "Rango explicito de mercado (posadas rurales hasta departamentos turisticos) que comunica flexibilidad. Headline corto y especifico. Vocabulario hotelero adecuado ('ocupacion', 'reservas').",
+      "screenshot_path": "data/track-c-pieces/screenshots/PIECE-008.jpg"
+    },
+    {
+      "id": "PIECE-009",
+      "source": "meta_ad_library",
+      "source_url": "https://www.facebook.com/ads/library/?id=941712055397574",
+      "library_id": "941712055397574",
+      "advertiser": "Loggro",
+      "platforms": ["facebook", "instagram"],
+      "format": "image",
+      "product_line": "Restobar",
+      "first_seen": "2026-05-11",
+      "still_active": true,
+      "multi_version": false,
+      "versions_count": 1,
+      "copy": {
+        "primary_text": "¿Todavía tomas pedidos en papel en horas pico? 📝\n\nCon Loggro Restobar los envías directo a cocina desde tu celular o tablet.\n\n👉 Evita errores y gana agilidad. Haz clic y pruébalo.",
+        "headline": "Envía pedidos directo a cocina 🍳",
+        "description": "Toma pedidos desde celular o tablet",
+        "cta_button": "Get quote"
+      },
+      "visual_description": "Imagen cuadrada 600x600 con mesero usando tablet, branding Loggro Restobar.",
+      "landing_destination": "https://promo.loggro.com/ (PROMO.LOGGRO.COM display URL en el ad)",
+      "brand_voice_compliance": {
+        "no_em_dashes": true,
+        "claims_with_substance": true,
+        "tone_matches_audience": true,
+        "format_respects_channel": true
+      },
+      "why_good": "Pieza mas reciente del set (May 11), hook con escenario operacional concreto (horas pico, papel), beneficio doble (evita errores + gana agilidad). Tono cercano apropiado para dueño de bar/restaurante.",
+      "screenshot_path": "data/track-c-pieces/screenshots/PIECE-009.jpg"
+    },
+    {
+      "id": "PIECE-010",
+      "source": "meta_ad_library",
+      "source_url": "https://www.facebook.com/ads/library/?id=739974378725532",
+      "library_id": "739974378725532",
+      "advertiser": "Loggro",
+      "platforms": ["facebook", "instagram"],
+      "format": "video",
+      "video_duration_seconds": 46,
+      "product_line": "Restobar+Pymes (cross-product)",
+      "first_seen": "2026-01-07",
+      "still_active": true,
+      "multi_version": false,
+      "versions_count": 1,
+      "copy": {
+        "primary_text": "🔗 ¡Gestiona tu restaurante y tus finanzas como un solo equipo!\n\nCon Loggro Restobar y Loggro Pymes todo se sincroniza: pedidos, facturas, inventario y contabilidad.\n\n📲 Haz clic y solicita tu cotización.",
+        "headline": "📲 Pedidos desde cualquier dispositivo",
+        "description": "¡Solicita tu demostración gratis!",
+        "cta_button": "Get quote"
+      },
+      "visual_description": "Video vertical 46s con UI de sincronizacion entre Restobar (cocina/caja) y Pymes (contabilidad/inventario).",
+      "landing_destination": "https://promo.loggro.com/ (PROMO.LOGGRO.COM display URL en el ad)",
+      "brand_voice_compliance": {
+        "no_em_dashes": true,
+        "claims_with_substance": true,
+        "tone_matches_audience": true,
+        "format_respects_channel": true
+      },
+      "why_good": "Pieza cross-product que muestra ecosistema integrado (Restobar + Pymes), beneficio concreto de sincronizacion (pedidos, facturas, inventario, contabilidad). Mas larga del set (46s) por la complejidad del mensaje cross-sell.",
+      "screenshot_path": "data/track-c-pieces/screenshots/PIECE-010.jpg"
+    }
+  ]
+}
