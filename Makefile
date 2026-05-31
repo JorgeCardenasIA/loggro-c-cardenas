@@ -1,4 +1,4 @@
-.PHONY: help install dev test judge lint clean
+.PHONY: help install dev eval test lint clean
 
 help:
 	@echo "Comandos disponibles:"
@@ -13,15 +13,13 @@ install:
 	@command -v uv >/dev/null 2>&1 && uv sync || pip install -e ".[dev]"
 
 dev:
-	@echo "Definí tu propio comando dev en este Makefile cuando arranques tu pipeline."
-	@echo "Sugerido: python -m tu_paquete.main"
+	python pipeline.py
 
 test:
 	pytest -v
 
-judge:
-	@echo "Definí cómo correr tu judge extendido aquí."
-	@echo "Sugerido: python scripts/run_judge.py --prompt eval/judge_prompt_extended.md --target outputs/"
+eval:
+	python pipeline.py --eval
 
 lint:
 	ruff check .

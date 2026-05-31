@@ -61,11 +61,11 @@ Los audios MP3 del Track D son grabaciones generadas con TTS (o reales anonimiza
 ```
 He leido y acepto los terminos de propiedad intelectual descritos arriba.
 
-Nombre completo: ____________________________________________
+Nombre completo: Jorge Alfredo Cardenas Alvarado 
 
-Fecha (YYYY-MM-DD): _________________________________________
+Fecha (YYYY-MM-DD): 31 de mayo 2026
 
-Firma: _______________________________________________________
+Firma: Jorge Cardenas
 ```
 
 ## 8. Versionamiento

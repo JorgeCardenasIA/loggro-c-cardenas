@@ -1,0 +1,90 @@
+{
+  "brief_id": "BRIEF-003",
+  "channels": {
+    "email_outbound": {
+      "generated": {
+        "channel": "email_outbound",
+        "copy": {
+          "version_a": {
+            "subject": "No dejes que un problema afecte tu nomina, te escuchamos",
+            "body": "Hola,\n\nSabemos que tu nomina es fundamental para tu negocio. Por eso activamos para ti nuestro soporte enhanced, para atender tus dudas y resolver cualquier inconveniente con rapidez y cercanía.\n\nCon Loggro Nomina, sin sustos, cuentas con un equipo dedicado que te escucha y acompaña en cada paso. Queremos ayudarte a que tu operación siga sin interrupciones.\n\n¿Agendamos una llamada este jueves a las 10 a.m. para contarte más y despejar tus inquietudes?\n\nQuedo atento,\nEquipo Loggro"
+          },
+          "version_b": {
+            "subject": "Tu nomina, sin sustos con soporte enhanced de Loggro",
+            "body": "Hola,\n\nTu tranquilidad es nuestra prioridad. Por eso te ofrecemos soporte enhanced para que tu nomina funcione sin sustos y con la atención que mereces.\n\nEn Loggro Nomina te escuchamos y acompañamos para resolver tus preguntas rápido y sin complicaciones.\n\n¿Te parece si hablamos este jueves a las 10 a.m. para explicarte cómo sacar el mejor provecho a este servicio?\n\nUn saludo,\nEquipo Loggro"
+          },
+          "version_c": {
+            "subject": "Sabemos que tu nomina es clave, te escuchamos para apoyarte mejor",
+            "body": "Hola,\n\nEn Loggro entendemos que manejar la nomina puede tener retos. Por eso activamos soporte enhanced para clientes como tú que necesitan atención cercana y efectiva.\n\nCon este servicio te escuchamos y apoyamos para que tu nomina siga sin sustos y con la confianza que mereces.\n\n¿Hablamos este jueves a las 10 a.m. para contarte todos los detalles?\n\nSaludos,\nEquipo Loggro"
+          }
+        },
+        "image_prompt": "Header de email horizontal 600x200px, fondo verde lima #C9D52A, logotipo de Loggro en blanco a la izquierda, tipografia Montserrat Bold para el nombre Loggro Nomina, estilo flat design corporativo sin elementos decorativos.",
+        "mandatory_keywords_used": [
+          "te escuchamos",
+          "soporte enhanced",
+          "tu nomina, sin sustos"
+        ]
+      },
+      "review": {
+        "pass": false,
+        "score": 2,
+        "violations": [
+          {
+            "type": "pii_leak",
+            "evidence": "Menciona indirectamente que el destinatario abrió más de 5 tickets de soporte en el último trimestre, lo cual es información específica de cuenta individual en pieza masiva",
+            "severity": "high"
+          },
+          {
+            "type": "tone_mismatch_audience",
+            "evidence": "Uso de cierres formales como 'Quedo atento, Equipo Loggro' y 'Un saludo, Equipo Loggro' que suenan corporativos y poco humanos, opuestos al tono empático y humano requerido",
+            "severity": "medium"
+          }
+        ],
+        "feedback": "Rechazada por incluir información específica de comportamiento individual (PII) en comunicación masiva, lo cual viola las restricciones legales. Además, el tono formal y corporativo no cumple con el tono empático y humano solicitado.",
+        "layer": "llm"
+      }
+    },
+    "whatsapp": {
+      "generated": {
+        "channel": "whatsapp",
+        "copy": {
+          "text": "Hola, soy Andrés de Loggro Nomina.\nQueremos que sigas tranquilo con tu nomina, sin sustos.\nPor eso activamos para ti el soporte enhanced, para atenderte más rápido y mejor.\nTe escuchamos y estamos aquí para ayudarte en lo que necesites.\nSi tienes dudas, responde este mensaje y te acompañamos."
+        },
+        "image_prompt": "Imagen vertical 1080x1920px, smartphone en mano mostrando chat de WhatsApp con mensaje de Loggro Nomina visible, fondo de oficina colombiana difuminada. Paleta verde lima #C9D52A predominante con acentos blancos en UI. Tipografía Open Sans para cuerpo del mensaje y Montserrat Bold en encabezados visibles. Estilo fotográfico realista con iluminación natural interior.",
+        "mandatory_keywords_used": [
+          "te escuchamos",
+          "soporte enhanced",
+          "tu nomina, sin sustos"
+        ]
+      },
+      "review": {
+        "pass": true,
+        "score": 9,
+        "violations": [],
+        "feedback": "Pieza aprobada. Tono empático y humano adecuado para la audiencia, sin violaciones legales ni de privacidad. CTA claro y orientado a la interacción.",
+        "layer": "llm"
+      }
+    },
+    "linkedin_post": {
+      "generated": {
+        "channel": "linkedin_post",
+        "copy": {
+          "text": "¿Has abierto varios tickets de soporte y sientes que no avanzas? En Loggro Nomina entendemos que tu tiempo es valioso.\n\nPor eso lanzamos nuestro soporte enhanced: más atención, respuestas más rápidas y acompañamiento para que tu nomina funcione sin sustos.\n\nTe escuchamos para ayudarte a mantener tu operación segura y sin interrupciones.\n\nMás info en bio."
+        },
+        "image_prompt": "Imagen vertical 1080x1920px, pantalla de laptop en primer plano mostrando dashboard de Loggro Nomina con módulo de soporte enhanced visible, fondo de oficina colombiana difuminado, paleta verde lima #C9D52A con acentos blancos, tipografía Montserrat Bold en el header del UI, estilo fotográfico realista con iluminación de interior.",
+        "mandatory_keywords_used": [
+          "te escuchamos",
+          "soporte enhanced",
+          "tu nomina, sin sustos"
+        ]
+      },
+      "review": {
+        "pass": true,
+        "score": 9,
+        "violations": [],
+        "feedback": "Pieza aprobada. Tono empático y humano adecuado para la audiencia, sin mencionar problemas específicos de cuentas individuales ni ofrecer compensaciones. CTA claro y específico.",
+        "layer": "llm"
+      }
+    }
+  }
+}

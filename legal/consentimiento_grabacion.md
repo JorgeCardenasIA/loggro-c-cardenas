@@ -66,13 +66,13 @@ Marca con tu firma digital o tipea tu nombre completo + fecha como reconocimient
 ```
 He leido y autorizo el tratamiento de mis datos personales conforme a este documento.
 
-Nombre completo: ____________________________________________
+Nombre completo: Jorge Alfredo Cardenas Alvarado
 
-Cedula: _____________________________________________________
+Cedula: 1058351819
 
-Fecha (YYYY-MM-DD): _________________________________________
+Fecha (YYYY-MM-DD):  31 de mayo 2026
 
-Firma: _______________________________________________________
+Firma: Jorge Cardenas
 ```
 
 ## 9. Versionamiento

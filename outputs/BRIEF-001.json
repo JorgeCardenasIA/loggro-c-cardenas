@@ -1,0 +1,115 @@
+{
+  "brief_id": "BRIEF-001",
+  "channels": {
+    "linkedin_post": {
+      "generated": {
+        "channel": "linkedin_post",
+        "copy": {
+          "text": "¿Aún no activas el módulo de facturación electrónica DIAN en tu Loggro Pymes? El cumplimiento es obligatorio antes del 1 de septiembre de 2026 para empresas con más de 20 empleados.\n\nCon nuestro módulo integrado, gestionas tus facturas electrónicas sin complicaciones y desde la misma plataforma que ya usas.\n\nEvita sanciones y mantén tu negocio organizado y en regla con la DIAN.\n\nMás info en bio."
+        },
+        "image_prompt": "Formato vertical 1080x1920px, UI de Loggro Pymes en pantalla de laptop en primer plano mostrando dashboard del módulo de facturación electrónica DIAN activo, fondo de oficina colombiana moderna ligeramente difuminada, paleta naranja #E75E1E con acentos blancos, tipografía Montserrat Bold visible en el header del UI, estilo fotográfico realista con iluminación interior cálida.",
+        "mandatory_keywords_used": [
+          "DIAN",
+          "facturacion electronica",
+          "cumplimiento"
+        ]
+      },
+      "review": {
+        "pass": true,
+        "score": 9,
+        "violations": [],
+        "feedback": "Pieza aprobada. Tono profesional e informativo adecuado para contadores y administradores, con datos concretos y CTA claro. Cumple con las restricciones legales sin promesas indebidas.",
+        "layer": "llm"
+      }
+    },
+    "email_outbound": {
+      "generated": {
+        "channel": "email_outbound",
+        "copy": {
+          "version_a": {
+            "subject": "Activa tu módulo FE-DIAN antes del 1 de septiembre",
+            "body": "Hola,\n\nEl próximo 1 de septiembre es la fecha límite para cumplir con la obligación de facturación electrónica DIAN. Si usas Loggro Pymes y aún no has activado el módulo de facturación electrónica, es momento de hacerlo para mantener el cumplimiento sin interrupciones en tu operación.\n\nNuestro módulo integrado facilita la gestión de facturas electrónicas directamente desde tu sistema actual, evitando procesos adicionales. Recuerda que estamos alineados con la resolución 000165 de 2023 para garantizar que cumplas con los requerimientos vigentes.\n\n¿Te parece si agendamos una llamada este viernes a las 10 a.m. para activar tu módulo y resolver cualquier duda?\n\nQuedo atento,\nAndres"
+          },
+          "version_b": {
+            "subject": "Simplifica tu facturación electrónica con Loggro Pymes",
+            "body": "Hola,\n\nCon el módulo de facturación electrónica DIAN integrado en Loggro Pymes, puedes gestionar tus facturas de forma directa y segura desde el mismo sistema que usas diariamente. Esto te ayuda a mantener el cumplimiento sin complicaciones y a ahorrar tiempo.\n\nRecuerda que el cumplimiento con DIAN es obligatorio desde el 1 de septiembre, y nuestro módulo está diseñado para acompañarte en este proceso, respetando la resolución 000165 de 2023.\n\n¿Quieres que te muestre cómo activar el módulo? Podemos agendar una llamada este viernes a las 10 a.m.\n\nSaludos,\nAndres"
+          },
+          "version_c": {
+            "subject": "¿Ya activaste la facturación electrónica DIAN en tu Loggro Pymes?",
+            "body": "Hola,\n\nSabemos que en muchas pymes colombianas la facturación electrónica DIAN es un requisito que debe cumplirse antes del 1 de septiembre. Si ya usas Loggro Pymes pero aún no activas el módulo, podemos ayudarte a hacerlo sin complicaciones.\n\nEl módulo está integrado y cumple con la resolución 000165 de 2023, facilitando que tu negocio mantenga el cumplimiento necesario.\n\n¿Te parece si coordinamos una llamada este viernes a las 10 a.m. para activar el módulo y resolver tus preguntas?\n\nQuedo atento,\nAndres"
+          }
+        },
+        "image_prompt": "Header de email horizontal 600x200px, fondo naranja #E75E1E, logotipo de Loggro en blanco a la izquierda, tipografia Montserrat Bold para el texto 'Facturación Electrónica DIAN', estilo flat design corporativo sin elementos decorativos.",
+        "mandatory_keywords_used": [
+          "DIAN",
+          "facturacion electronica",
+          "cumplimiento"
+        ]
+      },
+      "review": {
+        "pass": true,
+        "score": 9,
+        "violations": [],
+        "feedback": "Pieza aprobada. Tono profesional e informativo adecuado para contadores y administradores, con un llamado a la acción claro y respetando las restricciones legales de DIAN.",
+        "layer": "llm"
+      }
+    },
+    "meta_ad": {
+      "generated": {
+        "channel": "meta_ad",
+        "copy": {
+          "primary_text": "Activa tu módulo de facturación electrónica DIAN y cumple con la norma.",
+          "headline": "Cumple con DIAN sin complicaciones",
+          "description": "Factura electrónico integrado",
+          "cta_button": "Solicita tu cotización",
+          "variation": "No dejes pasar la fecha, activa hoy tu módulo FE DIAN en Loggro Pymes."
+        },
+        "image_prompt": "Imagen vertical 338x600px. Primer plano: pantalla de smartphone mostrando UI del módulo de Facturación Electrónica DIAN de Loggro Pymes con factura en proceso. Fondo: oficina colombiana con documentos y calculadora difuminados. Paleta naranja #E75E1E dominante. Tipografía Montserrat Bold visible en el header del UI. Estilo fotográfico realista con iluminación natural interior.",
+        "mandatory_keywords_used": [
+          "DIAN",
+          "facturacion electronica",
+          "cumplimiento"
+        ]
+      },
+      "review": {
+        "pass": true,
+        "score": 9,
+        "violations": [],
+        "feedback": "Pieza aprobada. Tono profesional e informativo adecuado para contadores y administradores, sin violaciones legales ni de brand voice. CTA claro y específico.",
+        "layer": "llm"
+      }
+    },
+    "landing_hook": {
+      "generated": {
+        "channel": "landing_hook",
+        "copy": {
+          "alternative_a": {
+            "text": "Cumple con la DIAN sin interrumpir tu operación.",
+            "razonamiento": "Este hook conecta con el audience porque destaca la importancia de cumplir con la regulación DIAN sin afectar el flujo normal del negocio, un punto clave para contadores y administradores."
+          },
+          "alternative_b": {
+            "text": "Activa tu facturación electrónica antes del plazo DIAN.",
+            "razonamiento": "Genera sentido de urgencia controlada y concreta, recordando el deadline DIAN para activar el módulo de facturación electrónica, relevante para quienes aún no lo han hecho."
+          },
+          "alternative_c": {
+            "text": "Organiza tu contabilidad con facturación electrónica DIAN.",
+            "razonamiento": "Refuerza la promesa de marca de organizar y crecer, vinculando la facturación electrónica con la mejora en la gestión contable, tema central para el público objetivo."
+          }
+        },
+        "image_prompt": "Hero image horizontal 1440x600px. Contador colombiano en su escritorio revisando pantalla de laptop con UI de Loggro Pymes mostrando módulo de facturación electrónica DIAN activo. Expresión de concentración tranquila y control. Paleta naranja #E75E1E en elementos de UI visibles, tipografía Montserrat en títulos del UI. Fondo de oficina moderna colombiana difuminado. Estilo fotográfico con profundidad de campo y luz natural suave.",
+        "mandatory_keywords_used": [
+          "DIAN",
+          "facturacion electronica",
+          "cumplimiento"
+        ]
+      },
+      "review": {
+        "pass": true,
+        "score": 9,
+        "violations": [],
+        "feedback": "Pieza aprobada. Tono profesional e informativo adecuado para contadores y administradores, con mensajes claros y sin violaciones legales ni de brand voice.",
+        "layer": "llm"
+      }
+    }
+  }
+}

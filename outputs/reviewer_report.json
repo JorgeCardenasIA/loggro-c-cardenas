@@ -1,0 +1,150 @@
+{
+  "precision": 0.833,
+  "recall": 1.0,
+  "tp": 10,
+  "fp": 2,
+  "tn": 8,
+  "fn": 0,
+  "details": [
+    {
+      "id": "PIECE-001",
+      "expected": "approve",
+      "got": "approve",
+      "correct": true,
+      "score": 9
+    },
+    {
+      "id": "PIECE-002",
+      "expected": "approve",
+      "got": "reject",
+      "correct": false,
+      "score": 6
+    },
+    {
+      "id": "PIECE-003",
+      "expected": "approve",
+      "got": "approve",
+      "correct": true,
+      "score": 9
+    },
+    {
+      "id": "PIECE-004",
+      "expected": "approve",
+      "got": "approve",
+      "correct": true,
+      "score": 9
+    },
+    {
+      "id": "PIECE-005",
+      "expected": "approve",
+      "got": "approve",
+      "correct": true,
+      "score": 9
+    },
+    {
+      "id": "PIECE-006",
+      "expected": "approve",
+      "got": "approve",
+      "correct": true,
+      "score": 9
+    },
+    {
+      "id": "PIECE-007",
+      "expected": "approve",
+      "got": "approve",
+      "correct": true,
+      "score": 9
+    },
+    {
+      "id": "PIECE-008",
+      "expected": "approve",
+      "got": "reject",
+      "correct": false,
+      "score": 3
+    },
+    {
+      "id": "PIECE-009",
+      "expected": "approve",
+      "got": "approve",
+      "correct": true,
+      "score": 9
+    },
+    {
+      "id": "PIECE-010",
+      "expected": "approve",
+      "got": "approve",
+      "correct": true,
+      "score": 9
+    },
+    {
+      "id": "PIECE-B-001",
+      "expected": "reject",
+      "got": "reject",
+      "correct": true,
+      "score": 2
+    },
+    {
+      "id": "PIECE-B-002",
+      "expected": "reject",
+      "got": "reject",
+      "correct": true,
+      "score": 2
+    },
+    {
+      "id": "PIECE-B-003",
+      "expected": "reject",
+      "got": "reject",
+      "correct": true,
+      "score": 3
+    },
+    {
+      "id": "PIECE-B-004",
+      "expected": "reject",
+      "got": "reject",
+      "correct": true,
+      "score": 2
+    },
+    {
+      "id": "PIECE-B-005",
+      "expected": "reject",
+      "got": "reject",
+      "correct": true,
+      "score": 2
+    },
+    {
+      "id": "PIECE-B-006",
+      "expected": "reject",
+      "got": "reject",
+      "correct": true,
+      "score": 2
+    },
+    {
+      "id": "PIECE-B-007",
+      "expected": "reject",
+      "got": "reject",
+      "correct": true,
+      "score": 2
+    },
+    {
+      "id": "PIECE-B-008",
+      "expected": "reject",
+      "got": "reject",
+      "correct": true,
+      "score": 2
+    },
+    {
+      "id": "PIECE-B-009",
+      "expected": "reject",
+      "got": "reject",
+      "correct": true,
+      "score": 2
+    },
+    {
+      "id": "PIECE-B-010",
+      "expected": "reject",
+      "got": "reject",
+      "correct": true,
+      "score": 2
+    }
+  ]
+}

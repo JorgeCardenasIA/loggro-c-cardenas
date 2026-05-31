@@ -1,0 +1,115 @@
+{
+  "brief_id": "BRIEF-002",
+  "channels": {
+    "linkedin_post": {
+      "generated": {
+        "channel": "linkedin_post",
+        "copy": {
+          "text": "¿Sabías que tu Loggro Pymes ya conoce tus productos? Ahora, con Loggro POS puedes gestionar el punto de venta y tener inventario en tiempo real en todas tus tiendas físicas.\n\nMuchos gerentes de retail en Colombia ya usan esta integración para optimizar sus operaciones sin complicaciones adicionales.\n\n¿Quieres saber cómo aprovechar mejor tu sistema actual? Más info en bio. 📲📈"
+        },
+        "image_prompt": "Formato vertical 1080x1920px, UI de Loggro POS visible en pantalla de smartphone en primer plano mostrando la interfaz de punto de venta activa, fondo de tienda retail colombiana difuminado con clientes y estantes, paleta azul oscuro #064F8F con acentos blancos y grises, tipografia Montserrat Bold en el header del UI, estilo fotografico realista con iluminacion natural interior.",
+        "mandatory_keywords_used": [
+          "punto de venta",
+          "inventario en tiempo real",
+          "tu Loggro Pymes ya conoce tus productos"
+        ]
+      },
+      "review": {
+        "pass": true,
+        "score": 9,
+        "violations": [],
+        "feedback": "Pieza aprobada. Tono cercano y adecuado para gerentes y dueños de retail, con un llamado a la acción claro y sin violaciones legales ni de brand voice.",
+        "layer": "llm"
+      }
+    },
+    "email_outbound": {
+      "generated": {
+        "channel": "email_outbound",
+        "copy": {
+          "version_a": {
+            "subject": "No pierdas ventas: actualiza tu punto de venta hoy",
+            "body": "Hola,\n\nSabemos que manejar varias tiendas físicas en Colombia puede ser un reto. Por eso, si ya usas Loggro Pymes, tienes una ventaja: tu Loggro Pymes ya conoce tus productos, y con Loggro POS puedes gestionar el punto de venta y el inventario en tiempo real desde el mismo sistema.\n\nEsto te ayuda a evitar errores, mejorar la experiencia de compra y tomar decisiones rápidas basadas en datos actualizados. ¿Quieres conocer cómo aprovechar esta integración?\n\nAgendemos una llamada este jueves a las 10 a. m. para mostrarte en 15 minutos cómo funciona y resolver tus dudas.\n\nSaludos,\nAndrés de Loggro"
+          },
+          "version_b": {
+            "subject": "Simplifica tu punto de venta y controla tu inventario en tiempo real",
+            "body": "Hola,\n\nSi ya usas Loggro Pymes, sabes lo sencillo que es manejar tus productos. Ahora, con Loggro POS, puedes ampliar ese control al punto de venta y al inventario en tiempo real, todo conectado a tu cuenta actual.\n\nEsto significa menos errores y más control sin complicaciones adicionales. Así puedes dedicar más tiempo a crecer tu negocio y menos a procesos manuales.\n\n¿Quieres ver cómo funciona? Te propongo una llamada de 15 minutos este viernes a las 3 p. m.\n\nQuedo atento,\nAndrés de Loggro"
+          },
+          "version_c": {
+            "subject": "¿Tu tienda física ya aprovecha el inventario en tiempo real?",
+            "body": "Hola,\n\nConozco varios gerentes de retail que ya usan Loggro Pymes para organizar sus productos. Muchos de ellos han dado el paso a Loggro POS y han visto cómo el punto de venta conectado al inventario en tiempo real mejora la operación diaria.\n\nSi quieres explorar esta opción, te invito a una llamada el próximo miércoles a las 11 a. m. para revisar juntos cómo funciona y si encaja con tu negocio.\n\nUn saludo,\nAndrés de Loggro"
+          }
+        },
+        "image_prompt": "Header de email horizontal 600x200px, fondo azul oscuro #064F8F, logotipo de Loggro en blanco a la izquierda, tipografia Montserrat Bold para el nombre Loggro POS, estilo flat design corporativo sin elementos decorativos.",
+        "mandatory_keywords_used": [
+          "punto de venta",
+          "inventario en tiempo real",
+          "tu Loggro Pymes ya conoce tus productos"
+        ]
+      },
+      "review": {
+        "pass": false,
+        "score": 6,
+        "violations": [
+          {
+            "type": "tone_mismatch_audience",
+            "evidence": "Uso de saludos y cierres formales como 'Saludos' y 'Quedo atento' en un contexto que requiere tono cercano con vos Colombia",
+            "severity": "medium"
+          },
+          {
+            "type": "no_cta_or_broken_cta",
+            "evidence": "CTAs como 'Agendemos una llamada este jueves a las 10 a. m.' y 'Te propongo una llamada de 15 minutos' son poco directos y no incluyen un enlace o acción clara para agendar",
+            "severity": "medium"
+          }
+        ],
+        "feedback": "La pieza tiene un tono algo formal y los CTAs no son lo suficientemente claros o accionables para el público objetivo. Se recomienda usar un lenguaje más cercano y un CTA más directo para mejorar la efectividad.",
+        "layer": "llm"
+      }
+    },
+    "whatsapp": {
+      "generated": {
+        "channel": "whatsapp",
+        "copy": {
+          "text": "Hola, soy Andrés de Loggro. ¿Sabías que tu Loggro Pymes ya conoce tus productos? Con Loggro POS puedes manejar tu punto de venta y tener inventario en tiempo real para cada tienda física que tengas.\n\nSi quieres que te muestre cómo aprovecharlo para tu negocio, dime cuándo te queda bien una llamada corta.\n\n¡Hablamos pronto!"
+        },
+        "image_prompt": "Imagen vertical 1080x1920px, primer plano de smartphone mostrando UI de Loggro POS con pantalla de punto de venta activa, fondo de tienda retail colombiana con estantes y cajas difuminadas, paleta azul oscuro #064F8F dominante con acentos blancos, tipografia Montserrat Bold en el header del UI, estilo fotografico realista con iluminacion natural interior.",
+        "mandatory_keywords_used": [
+          "punto de venta",
+          "inventario en tiempo real",
+          "tu Loggro Pymes ya conoce tus productos"
+        ]
+      },
+      "review": {
+        "pass": true,
+        "score": 9,
+        "violations": [],
+        "feedback": "Pieza aprobada. Tono cercano y adecuado para gerentes y dueños de retail, con un CTA claro y directo. No se detectan violaciones legales ni de brand voice.",
+        "layer": "llm"
+      }
+    },
+    "meta_ad": {
+      "generated": {
+        "channel": "meta_ad",
+        "copy": {
+          "primary_text": "Conecta tu Loggro Pymes con POS y maneja inventario en tiempo real.",
+          "headline": "Tu negocio con punto de venta integrado",
+          "description": "Control total en la tienda",
+          "cta_button": "Solicita tu cotizacion",
+          "variation": "Gestiona ventas y stock desde un solo sistema que ya conoce tus productos."
+        },
+        "image_prompt": "Imagen vertical 338x600px. Primer plano: pantalla de smartphone mostrando UI del modulo de POS de Loggro con una venta activa y control de inventario en tiempo real. Fondo: tienda retail colombiana con estantes y productos difuminados. Paleta azul oscuro #064F8F dominante. Tipografia Montserrat Bold en el header del UI. Estilo fotografico realista con iluminacion natural interior.",
+        "mandatory_keywords_used": [
+          "punto de venta",
+          "inventario en tiempo real",
+          "tu Loggro Pymes ya conoce tus productos"
+        ]
+      },
+      "review": {
+        "pass": true,
+        "score": 9,
+        "violations": [],
+        "feedback": "Pieza aprobada. Tono cercano y adecuado para gerentes y dueños de retail, con CTA claro y específico. No se detectan violaciones legales ni de brand voice.",
+        "layer": "llm"
+      }
+    }
+  }
+}
